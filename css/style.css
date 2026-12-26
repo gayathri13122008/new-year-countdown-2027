@@ -1,0 +1,105 @@
+ 
+
+@import url('https://fonts.googleapis.com/css2?family=Inspiration&display=swap');
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+
+}
+body{
+    
+    width: 100vw;
+    min-height: 100vh;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background: linear-gradient(rgba(0, 0, 0, 0.514),rgba(0, 0, 0, 0.533)),url(/assets/Gemini_Generated_Image_cf890c92d27e3b41.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: rgb(203, 245, 248);
+    text-shadow: 3px 3px 5px black;
+  
+    background-position: center;
+}
+
+.timer{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+     ;
+
+}
+.box h2, small {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 100px;
+    height: 50px;
+     
+}
+.countdown{
+    padding-bottom: 8px;
+}
+.new-year{
+
+  font-family: "Inspiration", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 50px;
+  color: rgb(240, 222, 51);
+  text-decoration: double;
+  text-shadow: 0 0 2px black, 0 0 20px orange, 0 0 30px orangered , 0 0 60px red ;
+  animation: glow 1s ease-in-out infinite alternate;
+}
+@media (min-width: 576px) {
+
+.countdown{
+    font-size: 20px;
+    
+}
+.new-year{
+    font-size: 75px;
+    text-decoration: double;
+}
+.box{
+    width: 120px;
+    height:40px;
+    font-size: 20px;
+}
+
+}
+    
+@media (min-width: 768px) {
+
+.countdown{
+    font-size: 30px;
+    
+}
+.new-year{
+    font-size: 100px;
+    text-decoration: double;
+}
+.box{
+    width: 150px;
+    height:40px;
+    font-size: 25px;
+}
+
+}
+ @keyframes glow{
+    from{
+        text-shadow:  0 0 1px black, 0 0 10px orange, 0 0 10px orangered , 0 0 10px red;
+    }
+    to{
+        text-shadow:  0 0 3px black, 0 0 30px orange, 0 0 50px orangered , 0 0 80px red;
+    }
+ }
